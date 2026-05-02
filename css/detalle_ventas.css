@@ -1,0 +1,86 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#f4f6f9;
+}
+
+.container{
+    max-width:1000px;
+    margin:40px auto;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1{
+    margin-bottom:15px;
+    color:#333;
+}
+
+.back{
+    display:inline-block;
+    margin-bottom:15px;
+    color:#2a5298;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.back:hover{
+    text-decoration:underline;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+thead{
+    background:#2a5298;
+    color:white;
+}
+
+th, td{
+    padding:12px;
+    text-align:left;
+    border-bottom:1px solid #e5e7eb;
+}
+
+tr:hover{
+    background:#f1f5f9;
+}
+
+.delete{
+    padding:6px 10px;
+    background:#ef4444;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    font-size:13px;
+}
+
+.delete:hover{
+    background:#dc2626;
+}
+
+.total-row{
+    background:#f8fafc;
+    font-size:18px;
+}
+
+.total-row td{
+    font-weight:bold;
+}
+
+.footer-back{
+    margin-top:15px;
+    display:inline-block;
+    color:#2a5298;
+    text-decoration:none;
+    font-weight:bold;
+}

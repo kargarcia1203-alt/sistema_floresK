@@ -1,0 +1,171 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#f4f6f9;
+}
+
+.container{
+    max-width:1100px;
+    margin:40px auto;
+}
+
+.container.small{
+    max-width:520px;
+    margin:60px auto;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom:20px;
+}
+
+/* TITULOS */
+h1,h2,h3{
+    margin:0;
+    color:#333;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* BOTONES */
+.btn{
+    display:inline-block;
+    padding:10px 15px;
+    background:#2a5298;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    margin-bottom:15px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1e3c72;
+}
+
+/* BACK */
+.back{
+    text-decoration:none;
+    background:#6c757d;
+    color:white;
+    padding:8px 12px;
+    border-radius:8px;
+    font-size:13px;
+}
+
+/* TABLAS */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th, td{
+    padding:12px;
+    border-bottom:1px solid #eee;
+}
+
+thead{
+    background:#2a5298;
+    color:white;
+}
+
+tr:hover{
+    background:#f1f5f9;
+}
+
+/* ACCIONES */
+a.action{
+    padding:6px 10px;
+    border-radius:6px;
+    color:white;
+    text-decoration:none;
+    font-size:13px;
+}
+
+.edit{ background:#f59e0b; }
+.delete{ background:#ef4444; }
+
+.edit:hover{ background:#d97706; }
+.delete:hover{ background:#dc2626; }
+
+/* STATUS */
+.status{
+    padding:4px 8px;
+    border-radius:6px;
+    font-size:12px;
+    color:white;
+}
+
+.pendiente{ background:#facc15; color:#000; }
+.proceso{ background:#f59e0b; color:#000; }
+.transito{ background:#3b82f6; }
+.entregado{ background:#22c55e; }
+.cancelado{ background:#ef4444; }
+
+/* FORM */
+label{
+    display:block;
+    margin-top:10px;
+    font-size:13px;
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin-top:6px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+input:focus, select:focus{
+    border-color:#adb2bc;
+    box-shadow:0 0 5px rgba(42,82,152,0.3);
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#2a5298;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1e3c72;
+}
+
+/* ALERT */
+.alert{
+    background:#fff3cd;
+    color:#856404;
+    padding:10px;
+    border-radius:8px;
+}
+
+/* RESUMEN */
+.resumen{
+    display:flex;
+    justify-content:space-between;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* GRID FORM SHOW */
+form.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr auto;
+    gap:10px;
+}

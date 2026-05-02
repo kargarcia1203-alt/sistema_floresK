@@ -1,0 +1,152 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#f4f6f9;
+}
+
+.container{
+    max-width:1100px;
+    margin:40px auto;
+}
+
+.container.small{
+    max-width:500px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* TITULOS */
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+/* INPUTS */
+label{
+    font-size:14px;
+    color:#555;
+    display:block;
+    margin-top:12px;
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    transition:0.3s;
+    background:white;
+}
+
+input:focus, select:focus{
+    border-color:#2a5298;
+    box-shadow:0 0 5px rgba(42,82,152,0.3);
+}
+
+/* BOTONES */
+button{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#2a5298;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1e3c72;
+}
+
+/* TABLAS */
+table{
+    width:100%;
+    border-collapse:collapse;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+thead{
+    background:#2a5298;
+    color:white;
+}
+
+th, td{
+    padding:12px;
+    text-align:left;
+    border-bottom:1px solid #e5e7eb;
+}
+
+tr:hover{
+    background:#f1f5f9;
+}
+
+/* BOTONES */
+.btn{
+    display:inline-block;
+    padding:10px 15px;
+    background:#2a5298;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    margin-bottom:15px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1e3c72;
+}
+
+/* ACCIONES */
+a.action{
+    padding:6px 10px;
+    border-radius:6px;
+    text-decoration:none;
+    font-size:13px;
+    color:white;
+    margin-right:5px;
+}
+
+.edit{
+    background:#f59e0b;
+}
+
+.delete{
+    background:#ef4444;
+}
+
+.edit:hover{
+    background:#d97706;
+}
+
+.delete:hover{
+    background:#dc2626;
+}
+
+/* ESTADOS */
+.status{
+    padding:4px 8px;
+    border-radius:6px;
+    font-size:12px;
+    color:white;
+    display:inline-block;
+}
+
+.activo{
+    background:#22c55e;
+}
+
+.inactivo{
+    background:#ef4444;
+}

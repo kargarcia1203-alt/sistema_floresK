@@ -1,0 +1,84 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* CARD LOGIN */
+.login-box{
+    background:white;
+    padding:35px;
+    width:320px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* TITULO */
+.login-box h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#333;
+}
+
+/* ERROR */
+.error{
+    background:#ffe5e5;
+    color:#d8000c;
+    padding:10px;
+    border-radius:8px;
+    font-size:14px;
+    margin-bottom:15px;
+    text-align:center;
+}
+
+/* LABEL */
+label{
+    font-size:14px;
+    color:#555;
+    display:block;
+    margin-top:10px;
+}
+
+/* INPUTS */
+input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus{
+    border-color:#2a5298;
+    box-shadow:0 0 5px rgba(42,82,152,0.3);
+}
+
+/* BOTON */
+button{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#2a5298;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1e3c72;
+}
+
+/* 🔥 mejora UX */
+button:active{
+    transform: scale(0.98);
+}

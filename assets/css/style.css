@@ -1,0 +1,270 @@
+/* Estilos globales del proyecto */
+
+body {
+    background: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background: #1f2937 !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.card-pro {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.25s;
+}
+
+.card-pro:hover {
+    transform: translateY(-5px);
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+.content-wrapper {
+    padding: 20px;
+}
+
+/* Estilos para la sidebar y layout */
+.sidebar {
+    width: 250px;
+    background: #343a40;
+    color: white;
+    padding: 20px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+}
+
+.sidebar a:hover {
+    background: #495057;
+}
+
+.main {
+    margin-left: 250px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.card h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #2a5298;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1e3c72;
+}
+
+/* Estilos para tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background: #f8f9fa;
+    font-weight: bold;
+}
+
+.status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.status.activo {
+    background: #22c55e;
+    color: white;
+}
+
+.status.inactive {
+    background: #ef4444;
+    color: white;
+}
+
+.status.pendiente {
+    background: #facc15;
+    color: #000;
+}
+
+.status.proceso {
+    background: #f59e0b;
+    color: #000;
+}
+
+.status.transito {
+    background: #3b82f6;
+    color: white;
+}
+
+.status.entregado {
+    background: #22c55e;
+    color: white;
+}
+
+.status.cancelado {
+    background: #ef4444;
+    color: white;
+}
+
+.error-message {
+    background: #fee;
+    color: #c33;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #fcc;
+}
+
+.action {
+    display: inline-block;
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-right: 5px;
+    font-size: 0.9em;
+}
+
+.action.edit {
+    background: #f59e0b;
+    color: #212529;
+}
+
+.action.edit:hover {
+    background: #d97706;
+}
+
+.action.delete {
+    background: #ef4444;
+    color: white;
+}
+
+.action.delete:hover {
+    background: #dc2626;
+}
+
+/* Clases adicionales */
+.table-empty {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Estilos para formularios */
+.form-card {
+    padding: 30px;
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #2a5298;
+    box-shadow: 0 0 5px rgba(42, 82, 152, 0.3);
+}
+
+.top-links {
+    margin-bottom: 20px;
+}
+
+.top-links a {
+    color: #2a5298;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.top-links a:hover {
+    text-decoration: underline;
+}
+
+.page-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.panel-btn {
+    background: #22c55e;
+    color: white;
+}
+
+.panel-btn:hover {
+    background: #16a34a;
+}
